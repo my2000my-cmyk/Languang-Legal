@@ -1,0 +1,803 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="澜光壁纸 HarmonyOS 版 1.0.7 用户协议">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:">
+  <title>用户协议｜澜光</title>
+  <style>
+    :root {
+      --paper: #f4ede2;
+      --paper-deep: #e9dccb;
+      --card: #fffdf9;
+      --ink: #211b18;
+      --ink-soft: #463a32;
+      --muted: #76675b;
+      --accent: #9b5427;
+      --accent-bright: #cf8247;
+      --gold: #e7aa62;
+      --line: rgba(71, 49, 34, .14);
+      --shadow: 0 24px 70px rgba(54, 36, 24, .10), 0 2px 10px rgba(54, 36, 24, .04);
+      --radius: 26px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 24px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(1100px 620px at 96% -8%, rgba(239, 168, 94, .30), transparent 65%),
+        radial-gradient(900px 560px at -8% 18%, rgba(112, 94, 128, .15), transparent 66%),
+        var(--paper);
+      font-family: "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+      font-size: 16px;
+      line-height: 1.85;
+      -webkit-font-smoothing: antialiased;
+      text-rendering: optimizeLegibility;
+    }
+
+    ::selection { background: rgba(231, 170, 98, .36); }
+
+    a { color: var(--accent); text-underline-offset: 4px; }
+    a:hover { color: var(--accent-bright); }
+    a:focus-visible {
+      outline: 2px solid var(--accent-bright);
+      outline-offset: 4px;
+      border-radius: 4px;
+    }
+
+    .page {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    .hero {
+      position: relative;
+      overflow: hidden;
+      margin: 22px auto 0;
+      width: min(1220px, calc(100% - 28px));
+      color: #fbf3e8;
+      background:
+        radial-gradient(620px 340px at 89% 0%, rgba(235, 150, 82, .28), transparent 72%),
+        radial-gradient(500px 380px at 4% 105%, rgba(158, 112, 148, .23), transparent 75%),
+        linear-gradient(145deg, #1c151a 0%, #171217 52%, #100d11 100%);
+      border: 1px solid rgba(255, 230, 204, .10);
+      border-radius: 34px;
+      box-shadow: 0 28px 80px rgba(28, 18, 15, .20);
+    }
+
+    .hero::before {
+      content: "";
+      position: absolute;
+      width: 310px;
+      height: 310px;
+      right: -72px;
+      top: 36px;
+      border: 1px solid rgba(238, 178, 112, .17);
+      border-radius: 50%;
+      box-shadow:
+        0 0 0 44px rgba(238, 178, 112, .035),
+        0 0 0 92px rgba(238, 178, 112, .025);
+      pointer-events: none;
+    }
+
+    .hero::after {
+      content: "LANGUANG";
+      position: absolute;
+      right: 30px;
+      bottom: -26px;
+      color: rgba(255, 244, 231, .035);
+      font-size: clamp(60px, 11vw, 140px);
+      font-weight: 700;
+      letter-spacing: .06em;
+      line-height: 1;
+      pointer-events: none;
+      white-space: nowrap;
+    }
+
+    .hero-top,
+    .hero-copy {
+      position: relative;
+      z-index: 1;
+      padding-left: clamp(24px, 5vw, 64px);
+      padding-right: clamp(24px, 5vw, 64px);
+    }
+
+    .hero-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding-top: 28px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #fff7ed;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 22px;
+      letter-spacing: .16em;
+    }
+
+    .brand:hover { color: #fff; }
+    .brand svg { width: 42px; height: 42px; flex: 0 0 auto; }
+    .brand small {
+      color: var(--gold);
+      font-size: 9px;
+      font-weight: 500;
+      letter-spacing: .22em;
+      margin-left: 2px;
+    }
+
+    .version-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 7px 13px;
+      border: 1px solid rgba(255, 232, 207, .18);
+      border-radius: 999px;
+      color: #e8d8c5;
+      background: rgba(255, 255, 255, .045);
+      font-size: 12px;
+      white-space: nowrap;
+    }
+
+    .version-pill::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 12px rgba(231, 170, 98, .8);
+    }
+
+    .hero-copy { padding-top: clamp(36px, 6vw, 72px); padding-bottom: clamp(34px, 6vw, 64px); }
+
+    .kicker {
+      margin: 0 0 15px;
+      color: var(--gold);
+      font-size: 10.5px;
+      font-weight: 600;
+      letter-spacing: .30em;
+    }
+
+    h1 {
+      margin: 0;
+      max-width: 820px;
+      font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, SimSun, serif;
+      font-size: clamp(48px, 8vw, 92px);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: .03em;
+      color: #fffaf3;
+      text-wrap: balance;
+    }
+
+    .subtitle {
+      max-width: 650px;
+      margin: 24px 0 0;
+      color: #d6c6b5;
+      font-size: clamp(15px, 1.8vw, 18px);
+      line-height: 1.9;
+    }
+
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 28px;
+      margin-top: 30px;
+      color: #baa999;
+      font-size: 12.5px;
+      letter-spacing: .04em;
+    }
+
+    .hero-meta span { display: inline-flex; align-items: baseline; gap: 8px; }
+    .hero-meta b { font-weight: 500; color: #e5d4c0; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 244px minmax(0, 1fr);
+      gap: 28px;
+      align-items: start;
+      width: min(1180px, calc(100% - 40px));
+      margin: 36px auto 0;
+    }
+
+    .toc {
+      position: sticky;
+      top: 24px;
+      padding: 22px 18px;
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      background: rgba(255, 251, 244, .66);
+      backdrop-filter: blur(12px);
+      box-shadow: 0 12px 36px rgba(66, 46, 32, .05);
+    }
+
+    .toc-title {
+      margin: 0 8px 14px;
+      color: var(--muted);
+      font-size: 10px;
+      font-weight: 700;
+      letter-spacing: .24em;
+    }
+
+    .toc nav { display: grid; gap: 2px; }
+
+    .toc a {
+      display: flex;
+      gap: 10px;
+      align-items: baseline;
+      padding: 7px 9px;
+      border-radius: 9px;
+      color: var(--ink-soft);
+      font-size: 13px;
+      line-height: 1.5;
+      text-decoration: none;
+      transition: color .15s ease, background .15s ease;
+    }
+
+    .toc a span {
+      color: #aa8b74;
+      font-size: 10px;
+      font-variant-numeric: tabular-nums;
+      letter-spacing: .04em;
+    }
+
+    .toc a:hover {
+      color: var(--accent);
+      background: rgba(231, 170, 98, .12);
+    }
+
+    .document {
+      position: relative;
+      min-width: 0;
+      padding: clamp(26px, 5vw, 64px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: var(--card);
+      box-shadow: var(--shadow);
+    }
+
+    .draft-note {
+      display: flex;
+      gap: 11px;
+      align-items: flex-start;
+      margin: 0 0 30px;
+      padding: 13px 16px;
+      border: 1px dashed rgba(155, 84, 39, .52);
+      border-radius: 13px;
+      color: #754321;
+      background: #fff5e7;
+      font-size: 13px;
+      line-height: 1.75;
+    }
+
+    .draft-note b { flex: 0 0 auto; }
+
+    .lead {
+      margin: 0 0 26px;
+      padding-bottom: 28px;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink-soft);
+      font-size: clamp(17px, 2.1vw, 20px);
+      line-height: 1.95;
+      letter-spacing: .015em;
+    }
+
+    .lead strong { color: var(--ink); }
+
+    .facts {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin: 0 0 38px;
+    }
+
+    .fact {
+      padding: 17px 17px 16px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: linear-gradient(145deg, #fffaf1, #fbf4e7);
+    }
+
+    .fact small {
+      display: block;
+      margin-bottom: 5px;
+      color: var(--accent);
+      font-size: 9.5px;
+      font-weight: 700;
+      letter-spacing: .18em;
+    }
+
+    .fact strong {
+      display: block;
+      color: var(--ink);
+      font-size: 15px;
+      font-weight: 600;
+      line-height: 1.55;
+    }
+
+    .fact span {
+      display: block;
+      margin-top: 4px;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.65;
+    }
+
+    .document section {
+      scroll-margin-top: 24px;
+      padding: 1px 0 27px;
+      margin-bottom: 29px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .document section:last-of-type { border-bottom: 0; margin-bottom: 0; }
+
+    .article-no {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 5px;
+      color: var(--accent);
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .16em;
+    }
+
+    .article-no::before {
+      content: "";
+      width: 15px;
+      height: 1px;
+      background: var(--accent-bright);
+    }
+
+    h2 {
+      margin: 0 0 15px;
+      color: #241812;
+      font-family: "Noto Serif SC", "Source Han Serif SC", "Songti SC", STSong, SimSun, serif;
+      font-size: clamp(23px, 2.7vw, 30px);
+      font-weight: 700;
+      line-height: 1.45;
+      letter-spacing: .02em;
+    }
+
+    h3 {
+      margin: 24px 0 8px;
+      font-size: 16px;
+      font-weight: 700;
+      line-height: 1.6;
+      color: var(--ink);
+    }
+
+    p { margin: 0 0 13px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul, ol { margin: 8px 0 15px; padding-left: 1.45em; }
+    li { padding-left: 3px; margin: 6px 0; }
+    li::marker { color: var(--accent-bright); font-weight: 600; }
+
+    strong { color: #241812; font-weight: 700; }
+    code {
+      padding: 2px 6px;
+      border: 1px solid rgba(85, 61, 43, .11);
+      border-radius: 6px;
+      background: #f5ecdf;
+      color: #623a1e;
+      font-family: ui-monospace, "Cascadia Code", Consolas, monospace;
+      font-size: .88em;
+      overflow-wrap: anywhere;
+    }
+
+    .fill {
+      display: inline-block;
+      padding: 0 5px;
+      border-bottom: 1px dashed #c47337;
+      border-radius: 4px 4px 0 0;
+      background: #fff0d8;
+      color: #7a3816;
+      font-weight: 600;
+      line-height: 1.6;
+      overflow-wrap: anywhere;
+    }
+
+    .notice,
+    .tip {
+      margin: 22px 0;
+      padding: 17px 20px;
+      border-radius: 0 15px 15px 0;
+      color: var(--ink-soft);
+      font-size: 14.5px;
+      line-height: 1.85;
+    }
+
+    .notice {
+      border-left: 3px solid #bc713e;
+      background: linear-gradient(90deg, #fff1dc, #fff9ee);
+    }
+
+    .tip {
+      border-left: 3px solid #77a49b;
+      background: linear-gradient(90deg, #eef8f5, #f9fcf9);
+    }
+
+    .notice p:last-child, .tip p:last-child { margin-bottom: 0; }
+
+    .contact-card {
+      display: grid;
+      gap: 2px;
+      margin: 18px 0 4px;
+      padding: 7px 21px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: #fcf7ee;
+    }
+
+    .contact-row {
+      display: grid;
+      grid-template-columns: 108px minmax(0, 1fr);
+      gap: 12px;
+      padding: 11px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 14px;
+    }
+
+    .contact-row:last-child { border-bottom: 0; }
+    .contact-row dt { color: var(--muted); }
+    .contact-row dd { margin: 0; min-width: 0; }
+
+    .document-end {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-top: 38px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.7;
+    }
+
+    .seal {
+      display: grid;
+      place-items: center;
+      width: 42px;
+      height: 42px;
+      flex: 0 0 auto;
+      border: 1px solid rgba(164, 74, 54, .45);
+      border-radius: 9px;
+      color: #a44a36;
+      font-family: "Noto Serif SC", Songti SC, STSong, SimSun, serif;
+      font-size: 12px;
+      line-height: 1.15;
+      letter-spacing: .08em;
+      text-align: center;
+      transform: rotate(-3deg);
+    }
+
+    footer {
+      width: min(1180px, calc(100% - 40px));
+      margin: 0 auto;
+      padding: 28px 0 46px;
+      color: var(--muted);
+      font-size: 12px;
+    }
+
+    .footer-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      padding-top: 21px;
+      border-top: 1px solid var(--line);
+    }
+
+    .footer-brand { color: var(--ink-soft); letter-spacing: .13em; font-weight: 600; }
+    footer a { text-decoration: none; }
+
+    @media (max-width: 920px) {
+      .layout { grid-template-columns: 1fr; gap: 18px; margin-top: 22px; }
+      .toc { position: static; padding: 17px 17px 14px; }
+      .toc nav { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+
+    @media (max-width: 600px) {
+      body { font-size: 15.5px; }
+      .page, .layout, footer { width: min(100% - 26px, 1180px); }
+      .hero { width: calc(100% - 14px); margin-top: 8px; border-radius: 25px; }
+      .hero-top { padding-top: 21px; align-items: flex-start; }
+      .brand { font-size: 19px; }
+      .brand svg { width: 36px; height: 36px; }
+      .brand small { display: none; }
+      .version-pill { padding: 5px 9px; font-size: 10px; }
+      .hero-copy { padding-bottom: 35px; }
+      .hero-meta { display: grid; gap: 5px; }
+      .toc nav { grid-template-columns: 1fr 1fr; }
+      .toc a { padding: 6px 7px; font-size: 12px; }
+      .document { border-radius: 21px; }
+      .facts { grid-template-columns: 1fr; gap: 8px; }
+      .fact { padding: 13px 15px; display: grid; grid-template-columns: 88px 1fr; align-items: baseline; gap: 0 8px; }
+      .fact small { grid-row: 1 / span 2; margin: 0; }
+      .fact strong { font-size: 14px; }
+      .fact span { margin-top: 0; }
+      .contact-row { grid-template-columns: 1fr; gap: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      * { transition: none !important; }
+    }
+
+    @media print {
+      @page { margin: 18mm 16mm; }
+      body {
+        color: #111;
+        background: #fff;
+        font-size: 10.5pt;
+        line-height: 1.72;
+        -webkit-print-color-adjust: exact;
+        print-color-adjust: exact;
+      }
+      .hero {
+        width: 100%;
+        margin: 0 0 18px;
+        color: #1c1512;
+        background: #fff;
+        border: 0;
+        border-bottom: 1px solid #b8a58f;
+        border-radius: 0;
+        box-shadow: none;
+      }
+      .hero::before, .hero::after, .version-pill, .toc, .draft-note, footer { display: none !important; }
+      .hero-top { display: none; }
+      .hero-copy { padding: 0 0 16px; }
+      .kicker { color: #7b4826; }
+      h1 { color: #1c1512; font-size: 32pt; }
+      .subtitle { color: #473c34; margin-top: 10px; }
+      .hero-meta { color: #473c34; margin-top: 12px; }
+      .hero-meta b { color: #1c1512; }
+      .layout { display: block; width: 100%; margin: 0; }
+      .document { padding: 0; border: 0; border-radius: 0; box-shadow: none; background: #fff; }
+      .lead { font-size: 12pt; }
+      .facts { gap: 7px; margin-bottom: 20px; }
+      .fact { padding: 9px 10px; background: #faf7f1; break-inside: avoid; }
+      .fact strong { font-size: 10.5pt; }
+      .fact span { font-size: 8.5pt; }
+      .document section { padding-bottom: 12px; margin-bottom: 15px; }
+      h2 { font-size: 16pt; }
+      h3 { font-size: 11pt; }
+      .notice, .tip { padding: 10px 12px; font-size: 9.5pt; background: #faf7f1; }
+      .fill { background: #f2e6d4; color: #3c2415; }
+      .document-end { margin-top: 20px; padding-top: 12px; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="hero">
+    <div class="hero-top">
+      <a class="brand" href="#top" aria-label="澜光，返回顶部">
+        <svg viewBox="0 0 64 64" aria-hidden="true">
+          <circle cx="32" cy="26" r="14" fill="#E7AA62"/>
+          <circle cx="32" cy="26" r="21" fill="none" stroke="#E7AA62" stroke-opacity=".25"/>
+          <path d="M8 43c7-6 13-6 20 0s13 6 20 0 11-6 17-2" fill="none" stroke="#F5D8B3" stroke-width="2.3" stroke-linecap="round"/>
+          <path d="M12 51c6-4 11-4 17 0s11 4 17 0 8-4 12-2" fill="none" stroke="#E7AA62" stroke-opacity=".72" stroke-width="1.7" stroke-linecap="round"/>
+        </svg>
+        <span>澜光<small>LANGUANG</small></span>
+      </a>
+      <span class="version-pill">HarmonyOS · 版本 1.0.7</span>
+    </div>
+    <div class="hero-copy">
+      <p class="kicker">LEGAL · USER AGREEMENT</p>
+      <h1>用户协议</h1>
+      <p class="subtitle">关于使用澜光壁纸的方式、内置作品的许可边界，以及我们共同应遵守的规则。</p>
+      <div class="hero-meta">
+        <span><b>适用应用</b> 澜光壁纸（应用市场显示名：澜光）</span>
+        <span><b>生效及更新日期</b> <time datetime="2026-12-21">2026 年 12 月 21 日</time></span>
+      </div>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="toc" aria-label="协议目录">
+      <p class="toc-title">协 议 目 录</p>
+      <nav>
+        <a href="#article-1"><span>01</span>协议范围与接受</a>
+        <a href="#article-2"><span>02</span>服务内容</a>
+        <a href="#article-3"><span>03</span>素材许可与知识产权</a>
+        <a href="#article-4"><span>04</span>使用规范</a>
+        <a href="#article-5"><span>05</span>权限与本地数据</a>
+        <a href="#article-6"><span>06</span>服务可用性</a>
+        <a href="#article-7"><span>07</span>责任说明</a>
+        <a href="#article-8"><span>08</span>协议更新</a>
+        <a href="#article-9"><span>09</span>未成年人使用</a>
+        <a href="#article-10"><span>10</span>法律适用与争议</a>
+        <a href="#article-11"><span>11</span>联系我们</a>
+        <a href="#article-12"><span>12</span>其他约定</a>
+      </nav>
+    </aside>
+
+    <article class="document">
+
+      <p class="lead">
+        欢迎使用澜光。本《用户协议》（以下简称“本协议”）是你与 <span class="fill">蒙裕钧</span>（以下简称“我们”）之间关于下载、安装和使用澜光壁纸应用所达成的约定。我们会在你首次使用功能前展示本协议与《隐私政策》的完整离线文本，请在使用前认真阅读，特别是以<strong>加粗</strong>显示的权利许可与责任说明。<strong>只有你主动勾选同意并点击“同意并继续”后，本协议才对你生效</strong>；如不同意，可以退出应用并停止使用。
+      </p>
+
+      <div class="notice" role="note">
+        <p><strong>重要条款提示：</strong>请特别阅读<strong>第三条（素材许可与知识产权）、第七条（责任说明）、第八条（协议更新）和第十条（法律适用与争议解决）</strong>中与你有重大利害关系的内容。上述条款已采用加粗方式提示；如对其含义或后果有疑问，请通过第十一条所列方式联系我们，我们会在合理范围内向你说明。</p>
+      </div>
+
+      <div class="facts" aria-label="协议要点">
+        <div class="fact">
+          <small>OFFLINE</small>
+          <strong>离线壁纸工具</strong>
+          <span>无需注册账号即可使用</span>
+        </div>
+        <div class="fact">
+          <small>LOCAL</small>
+          <strong>你的收藏与记录</strong>
+          <span>仅保存在当前设备应用内</span>
+        </div>
+        <div class="fact">
+          <small>LICENSED</small>
+          <strong>原创素材许可</strong>
+          <span>个人欣赏与非商业使用</span>
+        </div>
+      </div>
+
+      <section id="article-1">
+        <div class="article-no">第一条</div>
+        <h2>协议范围与接受</h2>
+        <p>1.1 本协议适用于 HarmonyOS 版澜光壁纸应用（当前版本 1.0.7，应用市场显示名为“澜光”），以及我们通过该应用向你提供的功能、内容和相关服务。本协议与你通过应用市场、系统组件另行接受的规则共同适用；如本协议与我们发布的专项规则不一致，就相应事项以专项规则为准；涉及应用市场服务或第三方组件许可的，相应规则或授权条款在各自适用范围内优先；依法不得排除的强制性规定除外。</p>
+        <p>1.2 你应当具备与使用本应用相适应的民事行为能力。你主动勾选同意并点击“同意并继续”，即表示你已阅读、理解并同意受本协议约束；如你是未成年人，请在监护人陪同下阅读，并在取得监护人同意后使用。</p>
+        <p>1.3 <strong>本协议不排除或限制我们依法不得排除或限制的责任，也不减损你依法享有的消费者权益。</strong>任何条款与适用法律强制性规定不一致的，以该规定为准。</p>
+      </section>
+
+      <section id="article-2">
+        <div class="article-no">第二条</div>
+        <h2>服务内容</h2>
+        <p>2.1 澜光是一款 HarmonyOS 原生离线壁纸应用，提供内置壁纸展示、分类与搜索、详情与沉浸预览、收藏、下载记录、将内置高清原图保存至系统相册、减少动态效果的体验偏好，以及设备支持时的智感握姿适配等功能。具体功能及素材数量以你实际安装的版本为准。</p>
+        <p>2.2 当前版本<strong>无需注册或登录账号</strong>，不提供在线交易、付费订阅、自动续费、应用内购买、广告、用户投稿或公开评论服务。我们不会因为你可以打开本应用而要求你提供与使用无关的个人信息。</p>
+        <p>2.3 应用中的壁纸为静态图片素材。保存原图到相册、在系统相册中查看或由你在系统设置中设为壁纸，均由你主动操作；本应用不承诺、也不会在未经授权的情况下替你修改系统壁纸或系统设置。</p>
+        <p>2.4 应用可能根据法律法规、系统版本和产品迭代进行必要调整。某些功能可能需要设备、系统版本或系统能力支持，实际效果以你的设备为准。</p>
+      </section>
+
+      <section id="article-3">
+        <div class="article-no">第三条</div>
+        <h2>素材许可与知识产权</h2>
+        <p>3.1 本应用及其界面设计、文字说明、程序、图标、品牌标识和内置壁纸等内容的著作权、商标权及其他合法权益，依法归属于我们或相应权利人。除本协议明确许可外，我们保留全部权利。</p>
+        <p>3.2 在你持续遵守本协议的前提下，我们授予你一项<strong>有限的、非独占的、不可转让、不可转授权的个人许可</strong>：你可以在本人合法控制的设备上安装使用本应用，为个人欣赏、非商业用途浏览、收藏内置壁纸，并按应用提供的功能将原图保存到本人设备相册或由你自行设为个人壁纸。你违反本协议或我们依法终止许可时，该项许可相应终止。</p>
+        <p>3.3 <strong>未经我们或相应权利人书面许可，你不得实施以下行为：</strong></p>
+        <ul>
+          <li>将内置壁纸、界面素材或品牌标识作为独立商品、素材包或资源进行出售、出租、许可、批量分发，或用于建立与本应用相同的壁纸应用/素材库；</li>
+          <li>对内置素材或应用进行商业化复制、改编、剪辑、冒充原创、去除权利标识，或用于商业广告、产品包装等可能使公众误认来源的用途；</li>
+          <li>反编译、反向工程、拆解或试图提取源代码，但适用法律明确允许或强制保障的情形除外；</li>
+          <li>绕过、破坏应用的安全机制、访问控制，或以自动化工具批量抓取、批量下载素材，影响应用正常运行；</li>
+          <li>其他超出本条许可范围或侵犯他人合法权益的使用行为。</li>
+        </ul>
+        <div class="tip">
+          <p><strong>个人使用说明：</strong>你将自己合法保存的壁纸设置为个人设备背景，或以应用内正常路径浏览、收藏，不受第 3.3 条限制。将原始图片文件对外公开传播、提供下载或用于商业目的，不属于本条许可范围。</p>
+        </div>
+        <p>3.4 如你认为应用中的素材、标识或其他内容侵犯了你的合法权益，请通过第十一条所列方式联系我们，并提供权利凭证、具体内容及投诉说明。我们会依法及时核实、处理，并在必要时删除或下架相关内容。</p>
+      </section>
+
+      <section id="article-4">
+        <div class="article-no">第四条</div>
+        <h2>使用规范</h2>
+        <p>4.1 你应当在遵守法律法规和公序良俗的前提下使用本应用，不得利用本应用从事违法活动，也不得侵害国家、社会公共利益或他人的合法权益。</p>
+        <p>4.2 你不得干扰应用的正常运行，不得蓄意传播恶意程序、实施拒绝服务攻击、冒充官方发布修改版或捆绑额外收费/广告组件。若你使用的安装包来自非官方渠道或被第三方修改，我们在法律允许的范围内不对该修改版本的安全性、完整性作出保证。</p>
+        <p>4.3 你应妥善保管自己的设备、锁屏密码与系统账号。因你主动将图片保存到系统相册或设置为壁纸，图片可能被设备上其他有相册访问权限的应用或人员看到，这是设备使用中的固有情形，请你自行管理设备权限。</p>
+      </section>
+
+      <section id="article-5">
+        <div class="article-no">第五条</div>
+        <h2>系统权限与本地数据</h2>
+        <p>5.1 为完成你主动发起的原图保存，应用使用 HarmonyOS 系统安全保存组件。只有你在确认授权后，系统才为应用提供将所选图片写入系统相册所需的临时能力；该过程不会授权应用读取你的其他照片。拒绝授权不影响浏览、收藏等基础功能。</p>
+        <p>5.2 为在支持的设备上使导航收纳后的“我的”快捷图标靠近拇指，应用可能使用系统多模态感知能力提供的握持手/操作手状态，并在应用中声明 <code>ohos.permission.DETECT_GESTURE</code>。状态只在页面可见时于内存中实时处理，离开根页面即取消订阅，不保存握姿轨迹、不上传，也不用于身份识别。设备不支持或未获得系统授予时回退为默认靠右，其他功能不受影响。</p>
+        <p>5.3 你的<strong>收藏作品编号、下载记录、“减少动态效果”偏好，以及同意本协议与《隐私政策》的版本和时间</strong>仅保存在当前设备上的应用沙箱内，不会上传到我们的服务器。你可在“我的”中清除本地数据；确认后将清空收藏与下载记录，并撤回同意、移除同意版本与时间，返回首次选择页。你也可以通过卸载应用或清除应用数据移除这些本地记录。已保存到系统相册的图片由你自行管理，清除应用数据不会删除相册内的图片。</p>
+        <p>5.4 关于个人信息处理规则、权限说明和你的选择，以我们另行发布的《隐私政策》为准。接受本协议不替代你依据适用法律对个人信息处理作出的单独同意；个人信息处理事项以《隐私政策》为准，其他事项以本协议为准。</p>
+      </section>
+
+      <section id="article-6">
+        <div class="article-no">第六条</div>
+        <h2>服务可用性</h2>
+        <p>6.1 当前版本为离线应用，其浏览、收藏等主要功能不依赖我们的在线服务器。你可在本地内容正常读取的情况下使用；系统升级、设备故障、存储空间不足、设备时间设置异常、应用被系统或你主动限制后台运行等，可能影响部分功能表现。</p>
+        <p>6.2 我们可能因版本维护、功能升级、安全修复、法律要求或不可抗力等，暂时中断下载渠道、提供应用更新或在合理范围内调整功能。对于已安装版本，我们会以合理方式提示重要变化；依法需要提前通知或取得同意的，我们将按规定执行。</p>
+        <p>6.3 本应用不提供任何形式的在线存储或跨设备同步。你更换设备、卸载应用、清除数据或恢复出厂设置后，本地收藏与下载记录可能无法恢复；已保存到系统相册的图片是否可迁移，以你的设备系统和相册备份能力为准。</p>
+      </section>
+
+      <section id="article-7">
+        <div class="article-no">第七条</div>
+        <h2>责任说明</h2>
+        <p>7.1 我们会以合理谨慎的态度开发和维护应用，努力保障功能稳定和信息准确。如应用存在影响主要功能的缺陷，我们将依法采取修复、更新或其他合理措施。<strong>我们对因自身过错造成的直接损失依法承担责任；对于主要因下列不可归责于我们的原因造成的损失，我们在法律允许的范围内不承担责任：</strong></p>
+        <ul>
+          <li>你的设备、操作系统、第三方软件或网络环境存在异常，或你违反系统设置、权限规则进行操作；</li>
+          <li>你从非官方渠道获取被篡改、损坏的安装包，或自行修改、反编译应用；</li>
+          <li>地震、洪水、战争、政府行为、大规模网络或电力故障等不可抗力，以及虽经合理努力仍无法避免的第三方服务中断；</li>
+          <li>因你的个人设置、设备遗失或被他人使用导致的本地数据、收藏或已保存图片被删除、泄露或无法恢复。</li>
+        </ul>
+        <p>7.2 因我们的故意或重大过失造成你人身损害、财产损失的，或因我们违反适用法律、行政法规强制性规定造成损失的，我们依法承担相应责任。<strong>本条不排除或限制我们依法不得排除、限制的责任，亦不减损你作为消费者依法享有的权利。</strong></p>
+      </section>
+
+      <section id="article-8">
+        <div class="article-no">第八条</div>
+        <h2>协议更新</h2>
+        <p>8.1 我们可能因功能变化、产品迭代、法律法规或监管要求更新本协议。更新后的协议将在本页面或应用内显著位置发布，并在页面顶部标明生效日期与更新日期。对于实质性修改，我们会尽量在生效前以显著方式公布；依法需要另行取得你同意的，我们将在取得同意后适用。</p>
+        <p><strong>8.2 对于不实质减损你权利或增加你义务的调整，更新后的协议自公布时生效；涉及你重大权益变化的，我们将通过应用内弹窗、版本更新说明等合理方式提示，并在依法需要时重新取得你的同意。更新不溯及既往，不影响你已经发生的权利。</strong>如你不同意更新内容，可以停止使用并卸载应用；在依法需要单独同意而你未同意的情形下，我们不会以继续使用为由推定你同意该实质性变更。</p>
+      </section>
+
+      <section id="article-9">
+        <div class="article-no">第九条</div>
+        <h2>未成年人使用</h2>
+        <p>9.1 本应用为离线壁纸工具，不设社交、直播、付费、广告或用户生成内容功能。未成年人可在监护人指导下阅读本协议并使用应用；如涉及未成年人个人信息保护，我们将依照《中华人民共和国个人信息保护法》《未成年人网络保护条例》等适用规定执行。</p>
+        <p>9.2 如未成年人使用自己的设备，请监护人合理提醒其注意使用时长、妥善保管设备及本地图片；对于已保存至设备相册的个人壁纸，由设备使用者及监护人自行管理。</p>
+      </section>
+
+      <section id="article-10">
+        <div class="article-no">第十条</div>
+        <h2>法律适用与争议解决</h2>
+        <p>10.1 本协议的订立、生效、履行和解释适用中华人民共和国大陆地区法律（为本协议目的，不包括冲突法规则）。如你的经常居所地或相关法律赋予你更优的消费者保护权利，该等权利不因本协议而减损。</p>
+        <p>10.2 因本协议或使用本应用发生争议，双方应先友好协商；协商不成的，你可以依法向有管辖权的人民法院提起诉讼。对于消费者权益争议，适用法律关于管辖的强制性规定。本协议的争议条款不影响你依法向消费者组织、监管部门投诉或举报的权利。</p>
+      </section>
+
+      <section id="article-11">
+        <div class="article-no">第十一条</div>
+        <h2>联系我们</h2>
+        <p>如你对本协议、本应用或你的本地数据处理有疑问、意见或投诉，可以通过以下方式联系我们。我们会在收到后尽快核实并依法处理。</p>
+        <dl class="contact-card">
+          <div class="contact-row">
+            <dt>开发者主体</dt>
+            <dd><span class="fill">蒙裕钧</span></dd>
+          </div>
+          <div class="contact-row">
+            <dt>联系邮箱</dt>
+            <dd><span class="fill">my2000my@qq.com</span></dd>
+          </div>
+          <div class="contact-row">
+            <dt>适用应用</dt>
+            <dd>澜光壁纸（HarmonyOS 版）1.0.7</dd>
+          </div>
+        </dl>
+      </section>
+
+      <section id="article-12">
+        <div class="article-no">第十二条</div>
+        <h2>其他约定</h2>
+        <p>12.1 本协议任何条款被有管辖权机关认定为无效或不可执行的，不影响其他条款的效力；双方应以最接近原条款目的的有效约定替代该条款。</p>
+        <p>12.2 我们未行使或延迟行使本协议项下任何权利，不构成对该权利或任何其他权利的放弃。本协议部分条款对特定情形作出的特别约定，不丧失其在其他情形下的适用效力。</p>
+        <p>12.3 本协议构成双方就本应用使用事项的完整约定，取代此前双方就同一事项作出的口头或书面说明；但依法不得排除的消费者权益及《隐私政策》中对你更有利的个人信息保护承诺继续有效。</p>
+        <p>12.4 本协议以简体中文书写。我们可能发布其他语言译本，译本仅供阅读参考；译本与简体中文版本不一致时，以简体中文版本为准，但适用法律另有强制性规定的除外。</p>
+      </section>
+
+      <div class="document-end">
+        <div class="seal" aria-hidden="true">澜光<br>协议</div>
+        <div>
+          <div><strong>澜光壁纸用户协议 · 协议版本 v1.3</strong></div>
+          <div>适用应用版本：1.0.7（versionCode 1000007） · 更新日期：2026 年 12 月 21 日</div>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <footer>
+    <div class="footer-inner">
+      <span class="footer-brand">澜光 · LANGUANG WALLPAPER</span>
+      <span>本协议页面为纯静态 HTML，无外部字体、脚本或追踪代码。</span>
+      <a href="#top">返回顶部 ↑</a>
+    </div>
+  </footer>
+</body>
+</html>
