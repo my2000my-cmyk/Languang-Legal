@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="泛舟知音隐私政策（版本 2026-12-22.5）">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:">
+  <title>隐私政策｜泛舟知音</title>
+  <style>
+:root {
+  --paper: #f5f0e5; --paper-deep: #e9e0cf; --card: #fffdf8;
+  --ink: #203038; --ink-soft: #425158; --muted: #6e7c80;
+  --accent: #24515a; --accent-soft: #e5efee; --seal: #b84a33; --line: rgba(32, 48, 56, .14);
+  --shadow: 0 22px 60px rgba(44, 50, 44, .09), 0 2px 8px rgba(44, 50, 44, .04);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; color: var(--ink);
+  background: radial-gradient(900px 500px at 92% -8%, rgba(133, 170, 174, .20), transparent 70%), radial-gradient(700px 460px at -12% 102%, rgba(190, 160, 116, .16), transparent 72%), var(--paper);
+  font-family: "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  font-size: 16px; line-height: 1.9;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { color: var(--seal); }
+.wrap { width: min(900px, 100%); margin: 0 auto; padding: 28px 18px 54px; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+.brand { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.seal { width: 48px; height: 48px; border-radius: 14px; background: var(--seal); color: #fff8ec; display: grid; place-items: center; font: 700 27px/1 "Noto Serif SC", "Songti SC", SimSun, serif; box-shadow: 0 8px 18px rgba(150, 54, 35, .18); }
+.brand strong { display: block; font: 700 23px/1.25 "Noto Serif SC", "Songti SC", SimSun, serif; letter-spacing: .08em; }
+.brand small { display: block; color: var(--muted); font-size: 11px; letter-spacing: .12em; margin-top: 3px; }
+.home { text-decoration: none; font-size: 13px; color: var(--ink-soft); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; background: rgba(255, 253, 248, .6); }
+.card { background: rgba(255, 253, 248, .93); border: 1px solid rgba(255, 255, 255, .6); border-radius: 26px; box-shadow: var(--shadow); padding: clamp(22px, 4.5vw, 52px); }
+.eyebrow { margin: 0 0 8px; color: var(--seal); font-size: 11px; font-weight: 700; letter-spacing: .22em; }
+h1 { margin: 0; font: 700 clamp(32px, 6vw, 48px)/1.25 "Noto Serif SC", "Songti SC", SimSun, serif; letter-spacing: .04em; }
+.meta { margin: 14px 0 0; color: var(--muted); font-size: 13px; line-height: 1.85; }
+.meta strong { color: var(--ink-soft); font-weight: 600; }
+.divider { height: 1px; background: var(--line); margin: 26px 0 8px; }
+h2 { margin: 30px 0 10px; padding-left: 12px; border-left: 3px solid var(--seal); font: 600 19px/1.5 "Noto Serif SC", "Songti SC", SimSun, serif; color: var(--ink); }
+p { margin: 0 0 13px; color: var(--ink-soft); text-align: justify; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; background: var(--accent-soft); color: #24464c; border-radius: 5px; padding: 1px 5px; word-break: break-word; }
+.license { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; line-height: 1.7; background: #f2ede2; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin: 10px 0 16px; white-space: pre-wrap; word-break: break-word; color: var(--ink-soft); }
+.navlinks { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--line); }
+.navlinks a { text-decoration: none; border-radius: 999px; padding: 9px 15px; font-size: 13px; border: 1px solid var(--line); background: var(--card); color: var(--ink-soft); }
+.navlinks a.primary { background: var(--accent); color: #f7fbfa; border-color: var(--accent); }
+footer.site { margin-top: 22px; color: var(--muted); font-size: 12px; line-height: 1.8; text-align: center; }
+footer.site a { color: var(--ink-soft); }
+.docs { display: grid; gap: 12px; margin-top: 26px; }
+a.doc { display: flex; gap: 14px; align-items: center; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 17px 18px; transition: border-color .15s ease, transform .15s ease; }
+a.doc:hover { border-color: var(--accent); transform: translateY(-1px); }
+a.doc .num { color: var(--seal); font: 700 13px/1 ui-monospace, Menlo, monospace; }
+a.doc strong { display: block; font-family: "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 18px; }
+a.doc span { display: block; color: var(--muted); font-size: 12px; line-height: 1.65; }
+a.doc .arrow { margin-left: auto; color: var(--seal); font-size: 20px; }
+.notice { margin-top: 16px; padding: 12px 16px; background: var(--accent-soft); border-radius: 12px; color: #32555b; font-size: 13px; line-height: 1.8; }
+@media (max-width: 560px) { body { font-size: 15px; } .wrap { padding: 18px 12px 38px; } .card { border-radius: 20px; } h2 { margin-top: 24px; } }
+@media print { body { background: #fff; } .card { box-shadow: none; border: 0; padding: 0; } .topbar, .navlinks, footer.site { display: none; } }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+  <a class="brand" href="index.html" aria-label="泛舟知音法律文件首页">
+    <span class="seal" aria-hidden="true">音</span>
+    <span><strong>泛舟知音</strong><small>一叶诗舟 · 千年知音</small></span>
+  </a>
+  <a class="home" href="index.html">法律文件首页</a>
+</header><main class="card">
+  <p class="eyebrow">PRIVACY POLICY</p>
+  <h1>隐私政策</h1>
+  <p class="meta">版本 <strong>2026-12-22.5</strong> · 生效日期 <strong>2026年12月22日</strong> · 开发者：蒙裕钧 · 联系邮箱：<a href="mailto:ygyl10@163.com">ygyl10@163.com</a></p>
+  <div class="divider"></div>
+  <h2>一、引言与适用范围</h2>
+<p>泛舟知音重视你的个人信息与隐私。本政策说明你在使用泛舟知音时，本应用会处理哪些信息、处理目的与方式、保存期限以及你可以行使的权利。本政策项下的个人信息处理者为泛舟知音开发者蒙裕钧（个人开发者），联系邮箱：ygyl10@163.com。</p>
+<p>本应用不设账号，不收集姓名、手机号、身份证号、通讯录、位置、相册、麦克风、相机、设备识别码等信息；不接入广告、个性化推荐或第三方统计 SDK。</p>
+<h2>二、本机保存的信息</h2>
+<p>收藏诗篇 ID、批注内容、最近阅读足迹、飞花令战绩：保存在应用私有 Preferences（shidu_local_v1），用于展示你的学习记录；仅保存在本机，不上传。保存期限至你删除、清除应用数据或卸载应用。</p>
+<p>协议同意状态与版本：保存在本机，用于判断是否需要再次展示协议。</p>
+<p>内置内容：48 篇原创精读与 1024 篇 chinese-poetry 原文精选（附应用整理的参考译文、注释、赏析与背景，仅供参考）随安装包提供，只读、不联网拉取；应用更新时内容随新包一并更新。</p>
+<h2>三、内容来源与网络访问</h2>
+<p>当前版本的全部诗词内容、所属诗库与心境分类均内置于安装包，应用不申请 ohos.permission.INTERNET，也不在启动或点击时访问内容服务器；不存在内容更新接口、Mock 服务或上传请求。</p>
+<p>原文精选的诗词原文来自 chinese-poetry 开源项目（MIT License）；应用内保存其经过繁转简、去重和归类后的原文，并附加本项目自行整理的参考译文、注释、赏析与背景（仅供参考，并非 chinese-poetry 原数据）；开源数据的版权与许可声明随包附带。开源数据、字体来源与完整 MIT 许可可在应用内「舟中 → 关于 → 开源许可」阅读。原文展示、检索、批注输入与阅读均在本机完成。</p>
+<p>本应用不接入账号、广告、第三方统计或云端模型；如未来增加任何网络功能，会在启用前更新本政策并重新征得你的同意。</p>
+<h2>四、智感握姿</h2>
+<p>在横屏或阔直屏竖屏且应用位于前台时，应用通过系统 Multimodal Awareness Kit 读取握持手与操作手状态（LEFT/RIGHT/BOTH/UNKNOWN 等枚举），仅用于把导航栏放到顺手的一侧。应用不读取相机图像，不记录原始传感器数据。</p>
+<p>该能力需要 ohos.permission.DETECT_GESTURE（系统授予，不弹出授权对话框）。姿态信息只在内存中处理，不写入存储、不生成轨迹、不用于画像或推荐、不上传；离开横屏/阔直屏竖屏 Rail 形态或进入后台时立即停止订阅。设备不支持或返回错误时，应用自动回退到默认右手侧，不影响阅读。</p>
+<p>你可以在系统设置中关闭「智感握姿」；关闭后应用仍可正常使用，导航固定为默认右手侧。</p>
+<h2>五、窗口与运行信息</h2>
+<p>应用会读取窗口尺寸、安全区、前置摄像头避让区、屏幕旋转方向等运行信息，用于适配布局、使导航栏避让前摄与控制旋转策略；应用固定使用浅色模式，不读取系统深浅色偏好。这些信息只在本地处理，不保存、不上传。</p>
+<p>本地 hilog 运行日志包含窗口尺寸、安全区、旋转角度、握姿侧别与错误码等，不含收藏、批注、战绩等个人数据；正式版本将进一步收敛日志。</p>
+<h2>六、共享、转让与公开披露</h2>
+<p>本应用不会向第三方共享、转让或公开披露你的个人信息，也不会将你的个人信息传输至中华人民共和国境外；法律法规另有规定或有权机关依法要求时除外。本应用不接入第三方 SDK 或广告服务；如未来接入第三方服务，我们会在接入前说明并更新本政策。</p>
+<h2>七、存储地点、期限与安全</h2>
+<p>本机数据存储在你的设备上；收藏、批注、足迹、战绩与协议同意状态保留至你删除、清除应用数据或卸载应用。握姿状态仅存内存，应用退出即释放。</p>
+<p>我们采用应用沙箱、最小权限（仅申请智感握姿权限）与本地内置内容等措施保护信息。设备本身的安全同样重要，请妥善保管设备。若发生个人信息安全事件，我们将按法律法规要求采取补救措施，并在必要时向你告知或向有关主管部门报告。</p>
+<h2>八、你的权利</h2>
+<p>你可以在应用内查看、修改或删除收藏、批注、战绩与足迹（诗库、舟中、精读页）；可以在系统设置中关闭智感握姿；可以通过清除应用数据或卸载应用删除本机数据。</p>
+<p>你可以在应用内「舟中 → 关于 → 撤回协议同意」撤回对协议与隐私政策的同意。撤回后，应用将重新显示同意门并停止智感握姿订阅；撤回不影响你在撤回前基于同意进行的处理，但可能导致你无法继续使用需以同意为前提的功能。撤回不会自动删除设备上的收藏、批注等本机数据；如需删除，请按上一段操作。</p>
+<p>你还可以通过 ygyl10@163.com 联系我们，行使查阅、复制、更正、补充、删除、撤回同意、投诉等权利。我们通常会在收到请求后 15 个工作日内答复。当前版本没有账号或远程副本，删除后无法恢复。</p>
+<h2>九、未成年人保护</h2>
+<p>若你未满 14 周岁，请在监护人的同意与指导下使用本应用；未满 18 周岁的用户，建议在监护人知情和指导下使用。本应用不设账号、不联网，不主动收集未成年人的个人信息；如你或监护人发现我们在未获监护人同意的情况下处理了儿童个人信息，可通过上述邮箱联系我们，我们会尽快核实并删除。</p>
+<h2>十、政策更新与联系我们</h2>
+<p>本政策可能随功能或法律变化更新，并将在应用内公示；重要变更会重新取得你的同意，不同意时你可停止使用或卸载应用。</p>
+<p>个人信息处理者：蒙裕钧（个人开发者），联系邮箱：ygyl10@163.com。我们通常会在收到你的咨询、投诉或权利请求后 15 个工作日内答复。</p>
+  <nav class="navlinks" aria-label="法律文件导航">
+<a href="index.html">法律文件首页</a>
+<a href="user-agreement.html">用户协议</a>
+<a href="open-source.html">开源许可</a>
+</nav>
+</main>
+    <footer class="site">
+      泛舟知音 · HarmonyOS 离线诗词阅读应用 · 法律版本 2026-12-22.5<br>
+      开发者 / 个人信息处理者：蒙裕钧 · <a href="mailto:ygyl10@163.com">ygyl10@163.com</a>
+      
+    </footer>
+  </div>
+</body>
+</html>

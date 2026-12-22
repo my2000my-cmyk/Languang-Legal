@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="泛舟知音开源许可与第三方许可">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:">
+  <title>开源许可｜泛舟知音</title>
+  <style>
+:root {
+  --paper: #f5f0e5; --paper-deep: #e9e0cf; --card: #fffdf8;
+  --ink: #203038; --ink-soft: #425158; --muted: #6e7c80;
+  --accent: #24515a; --accent-soft: #e5efee; --seal: #b84a33; --line: rgba(32, 48, 56, .14);
+  --shadow: 0 22px 60px rgba(44, 50, 44, .09), 0 2px 8px rgba(44, 50, 44, .04);
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0; color: var(--ink);
+  background: radial-gradient(900px 500px at 92% -8%, rgba(133, 170, 174, .20), transparent 70%), radial-gradient(700px 460px at -12% 102%, rgba(190, 160, 116, .16), transparent 72%), var(--paper);
+  font-family: "HarmonyOS Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  font-size: 16px; line-height: 1.9;
+}
+a { color: var(--accent); text-underline-offset: 3px; }
+a:hover { color: var(--seal); }
+.wrap { width: min(900px, 100%); margin: 0 auto; padding: 28px 18px 54px; }
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 24px; }
+.brand { display: flex; align-items: center; gap: 12px; color: inherit; text-decoration: none; }
+.seal { width: 48px; height: 48px; border-radius: 14px; background: var(--seal); color: #fff8ec; display: grid; place-items: center; font: 700 27px/1 "Noto Serif SC", "Songti SC", SimSun, serif; box-shadow: 0 8px 18px rgba(150, 54, 35, .18); }
+.brand strong { display: block; font: 700 23px/1.25 "Noto Serif SC", "Songti SC", SimSun, serif; letter-spacing: .08em; }
+.brand small { display: block; color: var(--muted); font-size: 11px; letter-spacing: .12em; margin-top: 3px; }
+.home { text-decoration: none; font-size: 13px; color: var(--ink-soft); border: 1px solid var(--line); border-radius: 999px; padding: 7px 14px; background: rgba(255, 253, 248, .6); }
+.card { background: rgba(255, 253, 248, .93); border: 1px solid rgba(255, 255, 255, .6); border-radius: 26px; box-shadow: var(--shadow); padding: clamp(22px, 4.5vw, 52px); }
+.eyebrow { margin: 0 0 8px; color: var(--seal); font-size: 11px; font-weight: 700; letter-spacing: .22em; }
+h1 { margin: 0; font: 700 clamp(32px, 6vw, 48px)/1.25 "Noto Serif SC", "Songti SC", SimSun, serif; letter-spacing: .04em; }
+.meta { margin: 14px 0 0; color: var(--muted); font-size: 13px; line-height: 1.85; }
+.meta strong { color: var(--ink-soft); font-weight: 600; }
+.divider { height: 1px; background: var(--line); margin: 26px 0 8px; }
+h2 { margin: 30px 0 10px; padding-left: 12px; border-left: 3px solid var(--seal); font: 600 19px/1.5 "Noto Serif SC", "Songti SC", SimSun, serif; color: var(--ink); }
+p { margin: 0 0 13px; color: var(--ink-soft); text-align: justify; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: .9em; background: var(--accent-soft); color: #24464c; border-radius: 5px; padding: 1px 5px; word-break: break-word; }
+.license { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12.5px; line-height: 1.7; background: #f2ede2; border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; margin: 10px 0 16px; white-space: pre-wrap; word-break: break-word; color: var(--ink-soft); }
+.navlinks { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 30px; padding-top: 20px; border-top: 1px solid var(--line); }
+.navlinks a { text-decoration: none; border-radius: 999px; padding: 9px 15px; font-size: 13px; border: 1px solid var(--line); background: var(--card); color: var(--ink-soft); }
+.navlinks a.primary { background: var(--accent); color: #f7fbfa; border-color: var(--accent); }
+footer.site { margin-top: 22px; color: var(--muted); font-size: 12px; line-height: 1.8; text-align: center; }
+footer.site a { color: var(--ink-soft); }
+.docs { display: grid; gap: 12px; margin-top: 26px; }
+a.doc { display: flex; gap: 14px; align-items: center; text-decoration: none; color: inherit; background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 17px 18px; transition: border-color .15s ease, transform .15s ease; }
+a.doc:hover { border-color: var(--accent); transform: translateY(-1px); }
+a.doc .num { color: var(--seal); font: 700 13px/1 ui-monospace, Menlo, monospace; }
+a.doc strong { display: block; font-family: "Noto Serif SC", "Songti SC", SimSun, serif; font-size: 18px; }
+a.doc span { display: block; color: var(--muted); font-size: 12px; line-height: 1.65; }
+a.doc .arrow { margin-left: auto; color: var(--seal); font-size: 20px; }
+.notice { margin-top: 16px; padding: 12px 16px; background: var(--accent-soft); border-radius: 12px; color: #32555b; font-size: 13px; line-height: 1.8; }
+@media (max-width: 560px) { body { font-size: 15px; } .wrap { padding: 18px 12px 38px; } .card { border-radius: 20px; } h2 { margin-top: 24px; } }
+@media print { body { background: #fff; } .card { box-shadow: none; border: 0; padding: 0; } .topbar, .navlinks, footer.site { display: none; } }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="topbar">
+  <a class="brand" href="index.html" aria-label="泛舟知音法律文件首页">
+    <span class="seal" aria-hidden="true">音</span>
+    <span><strong>泛舟知音</strong><small>一叶诗舟 · 千年知音</small></span>
+  </a>
+  <a class="home" href="index.html">法律文件首页</a>
+</header><main class="card">
+  <p class="eyebrow">OPEN SOURCE & LICENSES</p>
+  <h1>开源许可</h1>
+  <p class="meta">版本 <strong>2026-12-22.5</strong> · 生效日期 <strong>2026年12月22日</strong> · 与此页面同步的应用内开源许可文本</p>
+  <div class="divider"></div>
+  <h2>一、诗词数据</h2>
+<p>本应用内置的 1024 篇原文精选来自开源项目 chinese-poetry，该项目以 MIT License 发布，Copyright (c) 2016 JackeyGao；完整许可文本可在应用包 rawfile/licenses/chinese-poetry-MIT.txt 中查阅。</p>
+<p>本应用从该仓库仅使用其中属于公共领域古代作品的诗词原文，不包含或复制该仓库中可能存在的现代白话译文、注释、赏析等可能受版权保护的附加内容；原始数据中「水墨唐诗」的现代释义在本应用中未使用。应用另行整理的参考译注见本页第三部分。</p>
+<p>这些古代作品已进入公共领域；本应用对原文进行了繁转简、去重、所属诗库/心境归类等本地处理。心境归类为应用自建标签，不是原数据集字段，也不代表唯一或权威的文学评价。</p>
+<p>《宋词精选》的选目参考了公共领域的《宋词三百首》，作品文本仍取自 chinese-poetry 数据；未复制其他现代整理本、译注或赏析。</p>
+<p>我们已在安装包中附带 chinese-poetry 的版权与许可声明（rawfile/licenses/chinese-poetry-MIT.txt），并在关于页与《用户协议》《隐私政策》中署名。</p>
+<h2>二、字体</h2>
+<p>标题字体基于 Ma Shan Zheng（Copyright 2018 The Ma Shan Zheng Project Authors），正文字体基于 LXGW WenKai 霞鹜文楷（Copyright 2021–2026 LXGW），均采用 SIL Open Font License 1.1。</p>
+<p>本应用打包的是经过子集化并重命名的衍生字体 ShiDuBrush 与 ShiDuWenKai；OFL 许可原文随安装包附于 rawfile/fonts/ 目录。</p>
+<h2>三、应用原创内容</h2>
+<p>48 篇精读的译文、注释、赏析、创作背景，以及 1024 篇原文精选所附的参考译文、注释、赏析与背景，均由本项目整理生成；界面设计、原创文案、四季插画与图标等，由本项目原创或通过本项目的生成脚本制作。原文精选的参考译注仅供参考。除法律另有规定或开源许可允许外，未经授权请勿复制用于商业用途。</p>
+<p>公共领域古籍与第三方开源数据、字体按各自的许可使用；本页所列开源许可不限制你依据法律或相应开源许可享有的权利。</p>
+<h2>四、MIT License（chinese-poetry）</h2>
+<div class="license">
+Copyright (c) 2016 JackeyGao
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+</div>
+  <nav class="navlinks" aria-label="法律文件导航">
+<a href="index.html">法律文件首页</a>
+<a href="privacy-policy.html">隐私政策</a>
+<a href="user-agreement.html">用户协议</a>
+</nav>
+</main>
+    <footer class="site">
+      泛舟知音 · HarmonyOS 离线诗词阅读应用 · 法律版本 2026-12-22.5<br>
+      开发者 / 个人信息处理者：蒙裕钧 · <a href="mailto:ygyl10@163.com">ygyl10@163.com</a>
+      
+    </footer>
+  </div>
+</body>
+</html>
