@@ -14,7 +14,14 @@
 - 开源许可：https://my2000my-cmyk.github.io/Languang-Legal/fanzhouzhiyin/open-source.html
 - 页面源文件：[`fanzhouzhiyin/`](fanzhouzhiyin/)（版本 2026-12-22.5）
 
+## 劳律明鉴
+- 法律文件首页：https://my2000my-cmyk.github.io/Languang-Legal/laolvmingjian/
+- 用户协议：https://my2000my-cmyk.github.io/Languang-Legal/laolvmingjian/user-agreement.html
+- 隐私政策：https://my2000my-cmyk.github.io/Languang-Legal/laolvmingjian/privacy-policy.html
+- 内容来源与许可：https://my2000my-cmyk.github.io/Languang-Legal/laolvmingjian/content-sources.html
+- 页面源文件：[`laolvmingjian/`](laolvmingjian/)（版本 2026-12-23.3；由 LaoLvMingJian 仓库 `scripts/build_legal_site.py` 从 `content/legal.json` 生成，与 App 内 `.3` 同文）
+
 ## 说明
 - 所有页面为静态 HTML，中文、无需登录、无二次跳转；由本仓库 `main` 分支通过 GitHub Pages 提供 HTTPS 访问。
 - 泛舟知音页面内容与 App 内 legal 2026-12-22.5 同源；如法律文本更新，应同步更新 `fanzhouzhiyin/` 页面。
-- 本仓库仅存放公开法律文本，不包含应用源代码（泛舟知音源代码位于私有仓库 `SHUDU`）。
+- 本仓库仅存放公开法律文本，不包含应用源代码（泛舟知音源代码位于私有仓库 `SHUDU`；劳律明鉴源代码位于私有仓库 `LaoLvMingJian`）。
