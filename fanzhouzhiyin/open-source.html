@@ -74,19 +74,19 @@ a.doc .arrow { margin-left: auto; color: var(--seal); font-size: 20px; }
   <h2>一、诗词数据（chinese-poetry，MIT License）</h2>
 <p>本应用内置的 1024 篇原文精选来自开源项目 chinese-poetry，该项目以 MIT License 发布，Copyright (c) 2016 JackeyGao；完整许可文本可在应用包 rawfile/licenses/chinese-poetry-MIT.txt 中查阅。</p>
 <p>本应用从该仓库仅使用其中属于公共领域古代作品的诗词原文，不包含或复制该仓库中可能存在的现代白话译文、注释、赏析等可能受版权保护的附加内容；原始数据中「水墨唐诗」的现代释义在本应用中未使用。应用另行整理的参考译注见本页第四部分。</p>
-<p>这些古代作品已进入公共领域；本应用对原文进行了繁转简、去重、所属诗库/心境归类等本地处理。心境归类为应用自建标签，不是原数据集字段，也不代表唯一或权威的文学评价。</p>
+<p>这些古代作品已进入公共领域；本应用对原文进行了繁转简、去重、所属诗库/心境归类等本地处理。心境归类为应用自建标签，不是原数据集字段，也不代表唯一或通行的文学评价。</p>
 <p>《宋词精选》的选目参考了公共领域的《宋词三百首》，作品文本仍取自 chinese-poetry 数据；未复制其他现代整理本、译注或赏析。</p>
 <p>我们已在安装包中附带 chinese-poetry 的版权与许可声明（rawfile/licenses/chinese-poetry-MIT.txt），并在关于页与《用户协议》《隐私政策》中署名。</p>
 <h2>二、拼音数据（pypinyin / pinyin-data / phrase-pinyin-data，MIT License）</h2>
 <p>原文拼音参考数据（entry/src/main/resources/rawfile/pinyin_data.json）由 pypinyin 0.56.0 在构建期生成，使用 pinyin-data 与 phrase-pinyin-data 数据，并叠加本项目 scripts/build_pinyin.py 中的 230 条古诗文多音字/通假字短语校正；应用运行时不依赖 Python、pypinyin 或其数据包。</p>
 <p>pypinyin（Copyright (c) 2016 mozillazg, 闲耘）、pinyin-data（Copyright (c) 2016 mozillazg）与 phrase-pinyin-data（Copyright (c) 2017 mozillazg）均采用 MIT License；许可文本随安装包附于 rawfile/licenses/pypinyin-MIT.txt、pinyin-data-MIT.txt、phrase-pinyin-data-MIT.txt，并在本页第七部分列出。</p>
-<p>生成范围：全部 1072 篇的原文（48 篇知音精读 + 1024 篇原典精选），共 7406 行、97015 个音节；标点不注音。拼音为程序辅助标注 + 本项目短语校正，多音字、通假字、古音、异读与断句仍可能有个别误差；界面统一提示以教材/权威注本为准，不作为教学或考试依据。</p>
+<p>生成范围：全部 1072 篇的原文（48 篇知音精读 + 1024 篇原典精选），共 7406 行、97015 个音节；标点不注音。拼音为程序辅助标注 + 本项目短语校正，多音字、通假字、古音、异读与断句仍可能有个别误差；界面统一提示以教材/通行注本为准，不作为教学或考试依据。</p>
 <h2>三、字体（SIL Open Font License 1.1）</h2>
-<p>标题字体基于 Ma Shan Zheng（Copyright 2018 The Ma Shan Zheng Project Authors），正文字体基于 LXGW WenKai 霞鹜文楷（Copyright 2021–2026 LXGW），均采用 SIL Open Font License 1.1。</p>
-<p>本应用打包的是经过子集化并重命名的衍生字体 ShiDuBrush 与 ShiDuWenKai；OFL 许可原文随安装包附于 rawfile/fonts/ 目录。</p>
+<p>标题字体基于 Ma Shan Zheng（Copyright 2018 The Ma Shan Zheng Project Authors），正文字体基于 LXGW WenKai 霞鹜文楷（Copyright 2021–2026 LXGW，基于 Klee One，Copyright 2020 The Klee Project Authors），均采用 SIL Open Font License 1.1。</p>
+<p>本应用打包的是经过子集化并重命名的衍生字体 ShiDuBrush 与 ShiDuWenKai；OFL 许可原文随安装包附于 rawfile/fonts/ 目录（OFL-LXGWWenKai.txt、OFL-MaShanZheng.txt），可向 ygyl10@163.com 索取；应用内本页列明字体来源与版权，MIT 许可全文见第六、七部分。</p>
 <h2>四、应用原创内容与 AI 辅助内容</h2>
 <p>48 篇知音精读的译文、注释、赏析、创作背景按项目现有记录为原创编写；界面设计、原创文案、四季插画与图标等由本项目原创或通过本项目的生成脚本制作。</p>
-<p>1024 篇原文精选所附的参考译文、注释、赏析与背景由本项目组织、借助 AI 辅助起草生成并经程序校验与抽样审阅，仅供参考，并非 chinese-poetry 原数据，也不是权威校注；应用内已统一标注「AI 辅助整理」。本项目不主张对纯 AI 自动生成部分的排他性权利，亦不保证其唯一性或准确性。</p>
+<p>1024 篇原文精选所附的参考译文、注释、赏析与背景由本项目组织、借助 AI 辅助起草生成并经程序校验与抽样审阅，仅供参考，并非 chinese-poetry 原数据，也不是专业校注；应用内已统一标注「AI 辅助生成整理」。本项目不主张对纯 AI 自动生成部分的排他性权利，亦不保证其唯一性或准确性。</p>
 <p>公共领域古籍与第三方开源数据、字体按各自的许可使用；本页所列开源许可不限制你依据法律或相应开源许可享有的权利。除法律另有规定或开源许可允许外，未经授权请勿将本项目原创内容用于商业用途。</p>
 <h2>五、语音朗读与系统语音合成</h2>
 <p>语音朗读调用设备系统 CoreSpeechKit 的离线文本转语音能力，由系统在本机合成并播放；本应用不内置、不下载、不调用第三方录音、配音、语音模型或在线音色。</p>
