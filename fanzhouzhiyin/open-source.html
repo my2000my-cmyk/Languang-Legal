@@ -19,7 +19,7 @@ html { scroll-behavior: smooth; }
 body {
   margin: 0; color: var(--ink);
   background: radial-gradient(900px 500px at 92% -8%, rgba(133, 170, 174, .20), transparent 70%), radial-gradient(700px 460px at -12% 102%, rgba(190, 160, 116, .16), transparent 72%), var(--paper);
-  font-family: "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
+  font-family: "Noto Sans SC", "PingFang SC", "Microsoft YaHei", system-ui, sans-serif;
   font-size: 16px; line-height: 1.9;
 }
 a { color: var(--accent); text-underline-offset: 3px; }
@@ -69,23 +69,40 @@ a.doc .arrow { margin-left: auto; color: var(--seal); font-size: 20px; }
 </header><main class="card">
   <p class="eyebrow">OPEN SOURCE & LICENSES</p>
   <h1>开源许可</h1>
-  <p class="meta">版本 <strong>2026-12-22.5</strong> · 生效日期 <strong>2026年12月22日</strong> · 与此页面同步的应用内开源许可文本</p>
+  <p class="meta">版本 <strong>2026-12-24.6</strong> · 生效日期 <strong>2026年12月24日</strong> · 与此页面同步的应用内开源许可文本</p>
   <div class="divider"></div>
-  <h2>一、诗词数据</h2>
+  <h2>一、诗词数据（chinese-poetry，MIT License）</h2>
 <p>本应用内置的 1024 篇原文精选来自开源项目 chinese-poetry，该项目以 MIT License 发布，Copyright (c) 2016 JackeyGao；完整许可文本可在应用包 rawfile/licenses/chinese-poetry-MIT.txt 中查阅。</p>
-<p>本应用从该仓库仅使用其中属于公共领域古代作品的诗词原文，不包含或复制该仓库中可能存在的现代白话译文、注释、赏析等可能受版权保护的附加内容；原始数据中「水墨唐诗」的现代释义在本应用中未使用。应用另行整理的参考译注见本页第三部分。</p>
+<p>本应用从该仓库仅使用其中属于公共领域古代作品的诗词原文，不包含或复制该仓库中可能存在的现代白话译文、注释、赏析等可能受版权保护的附加内容；原始数据中「水墨唐诗」的现代释义在本应用中未使用。应用另行整理的参考译注见本页第四部分。</p>
 <p>这些古代作品已进入公共领域；本应用对原文进行了繁转简、去重、所属诗库/心境归类等本地处理。心境归类为应用自建标签，不是原数据集字段，也不代表唯一或权威的文学评价。</p>
 <p>《宋词精选》的选目参考了公共领域的《宋词三百首》，作品文本仍取自 chinese-poetry 数据；未复制其他现代整理本、译注或赏析。</p>
 <p>我们已在安装包中附带 chinese-poetry 的版权与许可声明（rawfile/licenses/chinese-poetry-MIT.txt），并在关于页与《用户协议》《隐私政策》中署名。</p>
-<h2>二、字体</h2>
+<h2>二、拼音数据（pypinyin / pinyin-data / phrase-pinyin-data，MIT License）</h2>
+<p>原文拼音参考数据（entry/src/main/resources/rawfile/pinyin_data.json）由 pypinyin 0.56.0 在构建期生成，使用 pinyin-data 与 phrase-pinyin-data 数据，并叠加本项目 scripts/build_pinyin.py 中的 230 条古诗文多音字/通假字短语校正；应用运行时不依赖 Python、pypinyin 或其数据包。</p>
+<p>pypinyin（Copyright (c) 2016 mozillazg, 闲耘）、pinyin-data（Copyright (c) 2016 mozillazg）与 phrase-pinyin-data（Copyright (c) 2017 mozillazg）均采用 MIT License；许可文本随安装包附于 rawfile/licenses/pypinyin-MIT.txt、pinyin-data-MIT.txt、phrase-pinyin-data-MIT.txt，并在本页第七部分列出。</p>
+<p>生成范围：全部 1072 篇的原文（48 篇知音精读 + 1024 篇原典精选），共 7406 行、97015 个音节；标点不注音。拼音为程序辅助标注 + 本项目短语校正，多音字、通假字、古音、异读与断句仍可能有个别误差；界面统一提示以教材/权威注本为准，不作为教学或考试依据。</p>
+<h2>三、字体（SIL Open Font License 1.1）</h2>
 <p>标题字体基于 Ma Shan Zheng（Copyright 2018 The Ma Shan Zheng Project Authors），正文字体基于 LXGW WenKai 霞鹜文楷（Copyright 2021–2026 LXGW），均采用 SIL Open Font License 1.1。</p>
 <p>本应用打包的是经过子集化并重命名的衍生字体 ShiDuBrush 与 ShiDuWenKai；OFL 许可原文随安装包附于 rawfile/fonts/ 目录。</p>
-<h2>三、应用原创内容</h2>
-<p>48 篇精读的译文、注释、赏析、创作背景，以及 1024 篇原文精选所附的参考译文、注释、赏析与背景，均由本项目整理生成；界面设计、原创文案、四季插画与图标等，由本项目原创或通过本项目的生成脚本制作。原文精选的参考译注仅供参考。除法律另有规定或开源许可允许外，未经授权请勿复制用于商业用途。</p>
-<p>公共领域古籍与第三方开源数据、字体按各自的许可使用；本页所列开源许可不限制你依据法律或相应开源许可享有的权利。</p>
-<h2>四、MIT License（chinese-poetry）</h2>
+<h2>四、应用原创内容与 AI 辅助内容</h2>
+<p>48 篇知音精读的译文、注释、赏析、创作背景按项目现有记录为原创编写；界面设计、原创文案、四季插画与图标等由本项目原创或通过本项目的生成脚本制作。</p>
+<p>1024 篇原文精选所附的参考译文、注释、赏析与背景由本项目组织、借助 AI 辅助起草生成并经程序校验与抽样审阅，仅供参考，并非 chinese-poetry 原数据，也不是权威校注；应用内已统一标注「AI 辅助整理」。本项目不主张对纯 AI 自动生成部分的排他性权利，亦不保证其唯一性或准确性。</p>
+<p>公共领域古籍与第三方开源数据、字体按各自的许可使用；本页所列开源许可不限制你依据法律或相应开源许可享有的权利。除法律另有规定或开源许可允许外，未经授权请勿将本项目原创内容用于商业用途。</p>
+<h2>五、语音朗读与系统语音合成</h2>
+<p>语音朗读调用设备系统 CoreSpeechKit 的离线文本转语音能力，由系统在本机合成并播放；本应用不内置、不下载、不调用第三方录音、配音、语音模型或在线音色。</p>
+<p>朗读全部 1072 篇统一使用系统内置离线女声（聆小珊）与固定语速 0.88、音调 0.95、音量 0.98；界面标注「系统语音合成（AI 合成语音，非真人录音）」。「说书人」仅为朗读风格描述，不代表真人演绎或任何人物背书。朗读音频不保存、不导出、不提供下载。</p>
+<p>系统语音服务的使用适用设备系统与华为相关规则；华为《Core Speech Kit 个人数据处理说明》（最后修改 2025/6/13）列明文本转语音处理的文本不留存。</p>
+<h2>六、MIT License（chinese-poetry）</h2>
 <div class="license">
 Copyright (c) 2016 JackeyGao
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+<h2>七、MIT License（pypinyin / pinyin-data / phrase-pinyin-data）</h2>
+<div class="license">
+pypinyin: Copyright (c) 2016 mozillazg, 闲耘
+pinyin-data: Copyright (c) 2016 mozillazg
+phrase-pinyin-data: Copyright (c) 2017 mozillazg
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
@@ -97,7 +114,7 @@ THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRES
 </nav>
 </main>
     <footer class="site">
-      泛舟知音 · 离线诗词阅读应用 · 法律版本 2026-12-22.5<br>
+      泛舟知音 · 离线诗词阅读应用 · 法律版本 2026-12-24.6<br>
       开发者 / 个人信息处理者：蒙裕钧 · <a href="mailto:ygyl10@163.com">ygyl10@163.com</a>
       
     </footer>
