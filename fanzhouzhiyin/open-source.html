@@ -69,18 +69,19 @@ a.doc .arrow { margin-left: auto; color: var(--seal); font-size: 20px; }
 </header><main class="card">
   <p class="eyebrow">OPEN SOURCE & LICENSES</p>
   <h1>开源许可</h1>
-  <p class="meta">版本 <strong>2026-12-24.7</strong> · 生效日期 <strong>2026年12月24日</strong> · 与此页面同步的应用内开源许可文本</p>
+  <p class="meta">版本 <strong>2026-12-24.8</strong> · 生效日期 <strong>2026年12月24日</strong> · 与此页面同步的应用内开源许可文本</p>
   <div class="divider"></div>
   <h2>一、诗词数据（chinese-poetry，MIT License）</h2>
 <p>本应用内置的 1024 篇原文精选来自开源项目 chinese-poetry，该项目以 MIT License 发布，Copyright (c) 2016 JackeyGao；完整许可文本可在应用包 rawfile/licenses/chinese-poetry-MIT.txt 中查阅。</p>
 <p>本应用从该仓库仅使用其中属于公共领域古代作品的诗词原文，不包含或复制该仓库中可能存在的现代白话译文、注释、赏析等可能受版权保护的附加内容；原始数据中「水墨唐诗」的现代释义在本应用中未使用。应用另行整理的参考译注见本页第四部分。</p>
 <p>这些古代作品已进入公共领域；本应用对原文进行了繁转简、去重、所属诗库/心境归类等本地处理。心境归类为应用自建标签，不是原数据集字段，也不代表唯一或通行的文学评价。</p>
+<p>在 chinese-poetry 底本之上，本应用另做本地文字整理：极少数非 BMP 扩展区罕用字统一转为通用繁体/通用字（不改变字义与字数）；原数据中个别缺字按通行总集/别集核对后补正（如「闻弦病骨」「便拟明年」），仍有 3 首宋词（木兰花慢、河满子、荆溪咏）原缺字无法确认，保留「……」标示，不臆补；《木兰花慢》名句改用同篇完整句「正汉水、接天流」。整理后的原文以通行校注本为准。</p>
 <p>《宋词精选》的选目参考了公共领域的《宋词三百首》，作品文本仍取自 chinese-poetry 数据；未复制其他现代整理本、译注或赏析。</p>
 <p>我们已在安装包中附带 chinese-poetry 的版权与许可声明（rawfile/licenses/chinese-poetry-MIT.txt），并在关于页与《用户协议》《隐私政策》中署名。</p>
 <h2>二、拼音数据（pypinyin / pinyin-data / phrase-pinyin-data，MIT License）</h2>
 <p>原文拼音参考数据（entry/src/main/resources/rawfile/pinyin_data.json）由 pypinyin 0.56.0 在构建期生成，使用 pinyin-data 与 phrase-pinyin-data 数据，并叠加本项目 scripts/build_pinyin.py 中的 230 条古诗文多音字/通假字短语校正；应用运行时不依赖 Python、pypinyin 或其数据包。</p>
 <p>pypinyin（Copyright (c) 2016 mozillazg, 闲耘）、pinyin-data（Copyright (c) 2016 mozillazg）与 phrase-pinyin-data（Copyright (c) 2017 mozillazg）均采用 MIT License；许可文本随安装包附于 rawfile/licenses/pypinyin-MIT.txt、pinyin-data-MIT.txt、phrase-pinyin-data-MIT.txt，并在本页第七部分列出。</p>
-<p>生成范围：全部 1072 篇的原文（48 篇知音精读 + 1024 篇原典精选），共 7406 行、97015 个音节；标点不注音。拼音为程序辅助标注 + 本项目短语校正，多音字、通假字、古音、异读与断句仍可能有个别误差；界面统一提示以教材/通行注本为准，不作为教学或考试依据。</p>
+<p>生成范围：全部 1072 篇的原文（48 篇知音精读 + 1024 篇原典精选），共 7406 行、97171 个音节；标点不注音。拼音为程序辅助标注 + 本项目短语校正（230 条短语校正，另对 73 个罕用映射字按 Unihan 读音与上下文补充读音）；多音字、通假字、古音、异读与断句仍可能有个别误差；界面统一提示以教材/通行注本为准，不作为教学或考试依据。</p>
 <h2>三、字体（SIL Open Font License 1.1）</h2>
 <p>标题字体基于 Ma Shan Zheng（Copyright 2018 The Ma Shan Zheng Project Authors），正文字体基于 LXGW WenKai 霞鹜文楷（Copyright 2021–2026 LXGW，基于 Klee One，Copyright 2020 The Klee Project Authors），均采用 SIL Open Font License 1.1。</p>
 <p>本应用打包的是经过子集化并重命名的衍生字体 ShiDuBrush 与 ShiDuWenKai；OFL 许可原文随安装包附于 rawfile/fonts/ 目录（OFL-LXGWWenKai.txt、OFL-MaShanZheng.txt），可向 ygyl10@163.com 索取；应用内本页列明字体来源与版权，MIT 许可全文见第六、七部分。</p>
@@ -107,7 +108,10 @@ phrase-pinyin-data: Copyright (c) 2017 mozillazg
 Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the &quot;Software&quot;), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
 The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
 THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
-</div>
+<h2>八、Unicode 字符数据（Unihan，Unicode License v3）</h2>
+<p>本应用在整理原文罕用字时参考了 Unicode Character Database 的 Unihan 数据（kTraditionalVariant、kMandarin 等字段），用于将 73 个非 BMP 扩展区字映射为通用繁体/通用字并补充读音；Unihan 数据由 Unicode, Inc. 以 Unicode License v3 发布，Copyright © 1991–2026 Unicode, Inc.。</p>
+<p>Unicode License v3 许可全文随安装包附于 rawfile/licenses/unicode-license-v3.txt；仓库 docs/THIRD_PARTY_NOTICES.md 另记录官方许可地址。本应用仅使用 Unihan 中的字符映射与读音事实数据，不包含 Unihan 数据文件本身；映射结果已写入应用随包语料与拼音数据。</p>
+<p>Unicode 数据按「AS IS」提供，不附带明示或默示担保；本应用对映射与读音的选取负责，拼音与罕用字仍以教材、权威字典与通行校注本为准。</p>
   <nav class="navlinks" aria-label="法律文件导航">
 <a href="index.html">法律文件首页</a>
 <a href="privacy-policy.html">隐私政策</a>
@@ -115,7 +119,7 @@ THE SOFTWARE IS PROVIDED &quot;AS IS&quot;, WITHOUT WARRANTY OF ANY KIND, EXPRES
 </nav>
 </main>
     <footer class="site">
-      泛舟知音 · 离线诗词阅读应用 · 法律版本 2026-12-24.7<br>
+      泛舟知音 · 离线诗词阅读应用 · 法律版本 2026-12-24.8<br>
       开发者 / 个人信息处理者：蒙裕钧 · <a href="mailto:ygyl10@163.com">ygyl10@163.com</a>
       
     </footer>
